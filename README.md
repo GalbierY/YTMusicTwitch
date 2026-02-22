@@ -32,7 +32,7 @@ Extract the provided `.zip` file anywhere on your computer.
 
 2. Enable **Developer Mode** (top right corner)
 3. Click **Load unpacked**
-4. Select the extension folder
+4. Select the extension folder (ytmusic-extension)
 
 Done ✅
 
