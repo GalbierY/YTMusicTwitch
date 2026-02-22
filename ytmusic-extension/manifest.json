@@ -1,0 +1,28 @@
+{
+  "manifest_version": 3,
+  "name": "YTMusic Twitch AutoResponder",
+  "author": "Ygor Galbier",
+  "version": "1.0",
+  "description": "Respond automatically with !music from YouTube Music",
+  "permissions": [
+    "storage",
+    "identity"
+  ],
+  "host_permissions": [
+    "https://music.youtube.com/*",
+    "https://id.twitch.tv/*",
+    "wss://irc-ws.chat.twitch.tv/*"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_popup": "popup.html"
+  },
+  "content_scripts": [
+    {
+      "matches": ["https://music.youtube.com/*"],
+      "js": ["content.js"]
+    }
+  ]
+}
